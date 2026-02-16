@@ -1,0 +1,103 @@
+{
+  "tr": {
+    "nav": { "skills": "Yetenekler", "projects": "Projeler", "hireMe": "Hire me" },
+    "hero": {
+      "hello": "Merhaba Ben",
+      "title1": "Bilgisayar",
+      "title2": "Mühendisi",
+      "desc": "Full-stack web geliştiricisiyim. Minimal tasarımlar ve temiz kod severim.",
+      "ctaHire": "Hire Me"
+    },
+      "contact": {
+    "title": "Bir sonraki ürününde birlikte çalışalım.",
+    "email": "filizyigit204@gmail.com"
+  },
+    "skillsTitle": "Skills",
+    "skills": [
+      { "title": "JavaScript", "desc": "Modern JS ile uygulamalar geliştiriyorum." },
+      { "title": "React.js", "desc": "Component mimarisiyle UI geliştiriyorum." },
+      { "title": "Node.js", "desc": "API ve backend tarafına aşinayım." }
+    ],
+    "profileTitle": "Profile",
+    "profileLeftTitle": "Profile",
+    "profileItems": [
+      { "label": "Doğum Tarihi", "value": "15.11.2000" },
+      { "label": "Şehir", "value": "Kocaeli" },
+      { "label": "Eğitim", "value": "Bilgisayar Mühendisliği" },
+      { "label": "Rol", "value": "Front-end Developer" }
+    ],
+    "aboutTitle": "About Me",
+    "aboutText": "Merhaba, ben Filiz. Kocaeli’nde yaşıyorum.\nNevşehir’de tamamladığım Bilgisayar Mühendisliği lisans eğitimi boyunca yapay zekâ ve makine öğrenmesi tekniklerine yoğunlaştım.\nMezun olduktan sonra web tasarım alanına yöneldim.\nWorkintech’in 6 ay tam zamanlı Full Stack programına başvurdum.\nAnalitik test ve mülakatlardan oluşan ön elemeleri geçerek 2.000 aday arasından programa seçildim.\nProgramdan Mayıs ayında mezun olacağım.\nHer hafta tüm zamanımı, 40 saatimi vererek ve düzenli projeler geliştirerek programa başarıyla devam ediyorum.\nŞu anda React.js üzerine projeler geliştiriyorum.\nBu alanda kendimi geliştirmeyi ve kariyerime full stack developer olarak devam etmeyi hedefliyorum.",
+    "projectsTitle": "Projects",
+    
+  "projects": [
+    {
+      "title": "Pizza",
+      "desc": "Html ve css ile pizza sayfası tasarımı yapılmıştır.",
+      "stack": ["Html", "CSS"],
+      "github": "https://github.com/...",
+      "live": "https://fsweb-s8-challenge-pizza-mauve-eight.vercel.app/",
+      "image": "/images/image1.png"
+    },
+    {
+      "title": "Films",
+      "desc": "Kişisel film tablosu alanı oluşturmaktadır.",
+      "stack": ["react", "api"],
+      "github": "https://github.com/filizyigitt/fsweb-s10g2-redux-filmler-solution",
+      "live": "https://fsweb-s10g2-redux-filmler-solution-ten-jade.vercel.app/movies",
+      "image": "/images/image.png"
+    }
+  ]
+},
+  "en": {
+    "nav": { "skills": "Skills", "projects": "Projects", "hireMe": "Hire me" },
+    "hero": {
+      "hello": "Hi I'm",
+      "title1": "Computer",
+      "title2": "Engineer",
+      "desc": "I build scalable front-end products with clean code and minimal design.",
+      "ctaHire": "Hire Me"
+    },
+    "skillsTitle": "Skills",
+    "skills": [
+      { "title": "JavaScript", "desc": "I build modern apps with JS." },
+      { "title": "React.js", "desc": "I develop UI with component architecture." },
+      { "title": "Node.js", "desc": "Familiar with APIs and backend basics." }
+    ],
+    "profileTitle": "Profile",
+    "profileLeftTitle": "Profile",
+    "profileItems": [
+      { "label": "Birth Date", "value": "15.11.2000" },
+      { "label": "City", "value": "Kocaeli" },
+      { "label": "Education", "value": "Computer Engineering" },
+      { "label": "Role", "value": "Front-end Developer" }
+    ],
+    "aboutTitle": "About Me",
+    "aboutText": "I’m building React projects in Workintech Full Stack program.",
+    "projectsTitle": "Projects",
+     "projects": [
+    {
+      "title": "Pizza",
+      "desc": "A pizza page design was created using HTML and CSS.",
+      "stack": ["Html", "CSS"],
+      "github": "https://github.com/filizyigitt/fsweb-s4-bonus-challenge-html-pizza",
+      "live": "https://fsweb-s8-challenge-pizza-mauve-eight.vercel.app/",
+      "image": "/images/image1.png"
+    },
+    {
+      "title": "Films",
+      "desc": "It creates a personal film painting area.",
+      "stack": ["react", "api"],
+      "github": "https://github.com/filizyigitt/fsweb-s10g2-redux-filmler-solution",
+      "live": "https://fsweb-s10g2-redux-filmler-solution-ten-jade.vercel.app/movies",
+      "image": "/images/image.png"
+    }
+  ],
+    "contact": {
+    "title": "Let’s work together on your next product.",
+    "email": "filizyigit204@gmail.com"
+  }
+
+  }
+  
+}
